@@ -5,5 +5,6 @@
 
 # One-Line Cheeseburger Recipe
 
-A tiny Node 22 program that writes one line (152 characters) with a
-McDonald's-style cheeseburger recipe. Run: `node main.ts`
+A tiny Node 22 program that writes one line (159 characters) with a
+smash-style cheeseburger recipe: searing iron, lacy edges, and a
+one-minute steam wrap. Run: `node main.ts`
